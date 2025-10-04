@@ -1,0 +1,29 @@
+1: (Label: Allow), (Role: Member of Tenant), (Action: Send), (Condition: Credit of tenant is sufficient), (Resource: Document)
+
+2: (Label: Allow), (Role: Member of Tenant), (Condition: Action billed to tenant), (Resource: Any)
+
+3: (Label: Allow), (Role: Helpdesk), (Action: Search), (Resource: Document)
+
+4: (Label: Allow), (Role: Helpdesk), (Action: View meta-information), (Resource: Document)
+
+5: (Label: Allow), (Role: Helpdesk), (Action: Read), (Condition: Assigned responsible for tenant), (Resource: Document)
+
+6: (Label: Allow), (Role: Helpdesk), (Action: Manage tenant configurations), (Condition: Assigned responsible for tenant), (Resource: Tenant)
+
+7: (Label: Allow), (Role: Helpdesk), (Action: Delegate), (Condition: Maximum delegation time 4 weeks), (Resource: Tenant)
+
+8: (Label: Allow), (Role: Helpdesk), (Action: Delegate), (Condition: Maximum delegation time 12 weeks per year), (Resource: Tenant)
+
+9: (Label: Allow), (Role: Helpdesk), (Action: Read meta-data), (Condition: Read contents of conflicting document), (Resource: Document)
+
+10: (Label: Allow), (Role: Helpdesk), (Action: User role: read, Group role: update document meta-data), (Condition: Assigned responsible for tenant), (Resource: Tenant)
+
+11: (Label: Deny), (Role: Subtenant), (Condition: Revoke access), (Resource: Document)
+
+12: (Label: Allow), (Role: Tenant), (Action: Monitor strict access), (Resource: Document)
+
+13: (Label: Allow), (Role: Application Admin), (Action: Create new tenants, manage tenant configurations), (Resource: Tenant)
+
+14: (Label: Allow), (Role: Application Admin), (Action: Read meta-data), (Condition: Read contents of conflicting document), (Resource: Document)
+
+15: (Label: Deny), (Role: Any), (Action: Read), (Condition: Document labeled confidential), (Resource: Document)
